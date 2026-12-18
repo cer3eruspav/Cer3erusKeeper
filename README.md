@@ -1,12 +1,14 @@
 # Cer3erusKeeper
 
+> **The desktop organizer for the creatively lazy.** Clear the clutter now; bring it back when you need it.
+
 Cer3erusKeeper is a small Windows desktop drawer for files and shortcuts. Review desktop items, move selected items into dated folders, then restore them by day and file or shortcut type.
 
 ## Origin Story 🌱
 
 The desktop had become a wall of files: images, JSON, Markdown, shortcuts, and folders all competing for space. Tidying it manually meant deciding where every item belonged and remembering where to find it later.
 
-Cer3erusKeeper turns that chore into a reversible workflow. It previews the desktop first, moves only the items you confirm, and keeps their original paths in a manifest so they can be returned later. The goal is simple: make room without treating “clean up” as “delete.”
+Why call it a tool for the creatively lazy? Remembering where every item went is another chore. Cer3erusKeeper turns tidying into a reversible workflow: it previews the desktop first, moves only the items you confirm, and keeps their original paths in a manifest so they can be returned later. The goal is simple: make room without treating “clean up” as “delete.”
 
 ## Features ⚡
 
