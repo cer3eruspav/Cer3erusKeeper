@@ -1,0 +1,16 @@
+# Build output and packaged releases
+**/bin/
+**/obj/
+/artifacts/
+
+# Local archive and app preferences
+/Backups/
+**/settings.json
+**/install-manifest.json
+**/Uninstall.exe
+**/Uninstall.worker.exe
+
+# Local prototype scripts are retained in the working folder but are not part
+# of the Cer3erusKeeper application or its public release.
+/Clean-Desktop.ps1
+/Clean-Desktop.bat

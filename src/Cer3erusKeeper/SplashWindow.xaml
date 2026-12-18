@@ -1,0 +1,33 @@
+<Window x:Class="Cer3erusKeeper.SplashWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Cer3erusKeeper"
+        Width="420" Height="500"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None" ResizeMode="NoResize"
+        ShowInTaskbar="False" AllowsTransparency="True"
+        Background="Transparent">
+    <Border Background="{DynamicResource WindowBackgroundBrush}" CornerRadius="18"
+            BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1">
+        <Grid Margin="28">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <Image x:Name="BrandImage" Width="220" Height="220"
+                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                   Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant" />
+            <StackPanel Grid.Row="1" HorizontalAlignment="Center" Margin="0,14,0,0">
+                <TextBlock Text="Cer3erusKeeper" FontSize="26" FontWeight="SemiBold"
+                           HorizontalAlignment="Center" />
+                <TextBlock x:Name="LoadingText" Text="Preparing your drawer…"
+                           FontSize="13" Foreground="{DynamicResource SecondaryTextBrush}"
+                           HorizontalAlignment="Center" Margin="0,8,0,0" />
+            </StackPanel>
+            <TextBlock Grid.Row="2" Text="CER3ERUS TECH" FontSize="10"
+                       Foreground="{DynamicResource MutedTextBrush}"
+                       HorizontalAlignment="Center" Margin="0,28,0,0" />
+        </Grid>
+    </Border>
+</Window>
